@@ -49,3 +49,6 @@
 [submodule "academic/2026_term_up_autumn/2026tua-steklov-eccentric-annulus"]
 	path = academic/2026_term_up_autumn/2026tua-steklov-eccentric-annulus
 	url = https://github.com/jerzha40/2026tua-steklov-eccentric-annulus.git
+[submodule "academic/2026_term_up_autumn/2026tua-GWW-distinct-steklov"]
+	path = academic/2026_term_up_autumn/2026tua-GWW-distinct-steklov
+	url = https://github.com/jerzha40/2026tua-GWW-distinct-steklov.git
